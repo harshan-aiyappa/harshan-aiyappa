@@ -4,7 +4,7 @@
 
 <div align="center">
   
-  [![Portfolio](https://img.shields.io/badge/Portfolio-KimoNexus-6b7bff?style=for-the-badge&logo=framer&logoColor=white)](https://kimo-nexus.vercel.app/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-harshan--aiyappa.vercel.app-6b7bff?style=for-the-badge&logo=framer&logoColor=white)](https://harshan-aiyappa.vercel.app/)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshan-aiyappa)
   [![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/harshan_aiyappa)
   
@@ -34,7 +34,7 @@
 <table>
   <tr>
     <td width="33%">
-      <h3 align="center"><a href="https://github.com/Kimosabey/velocity-edge">VelocityEdge</a></h3>
+      <h3 align="center"><a href="https://github.com/harshan-aiyappa/velocity-edge">VelocityEdge</a></h3>
       <div align="center">L7 Edge Caching system. 1ms Latency.</div>
       <br />
       <div align="center">
@@ -42,7 +42,7 @@
       </div>
     </td>
     <td width="33%">
-      <h3 align="center"><a href="https://github.com/Kimosabey/live-nexus-ai">LiveNexus AI</a></h3>
+      <h3 align="center"><a href="https://github.com/harshan-aiyappa/live-nexus-ai">LiveNexus AI</a></h3>
       <div align="center">Real-time Hybrid Audio Intelligence.</div>
       <br />
       <div align="center">
@@ -50,7 +50,7 @@
       </div>
     </td>
     <td width="33%">
-      <h3 align="center"><a href="https://github.com/Kimosabey/data-quarantine">DataQuarantine</a></h3>
+      <h3 align="center"><a href="https://github.com/harshan-aiyappa/data-quarantine">DataQuarantine</a></h3>
       <div align="center">Streaming Data Quality Gateway.</div>
       <br />
       <div align="center">
@@ -60,7 +60,7 @@
   </tr>
   <tr>
     <td width="33%">
-      <h3 align="center"><a href="https://github.com/Kimosabey/docmind-ai">DocMind AI</a></h3>
+      <h3 align="center"><a href="https://github.com/harshan-aiyappa/docmind-ai">DocMind AI</a></h3>
       <div align="center">Enterprise RAG with Hybrid Search.</div>
       <br />
       <div align="center">
@@ -68,7 +68,7 @@
       </div>
     </td>
     <td width="33%">
-      <h3 align="center"><a href="https://github.com/Kimosabey/chronicle-ledge">ChronicleLedger</a></h3>
+      <h3 align="center"><a href="https://github.com/harshan-aiyappa/chronicle-ledger">ChronicleLedger</a></h3>
       <div align="center">Distributed Ledger with Raft Consensus.</div>
       <br />
       <div align="center">
@@ -76,7 +76,7 @@
       </div>
     </td>
     <td width="33%">
-      <h3 align="center"><a href="https://github.com/Kimosabey/token-forge">TokenForge</a></h3>
+      <h3 align="center"><a href="https://github.com/harshan-aiyappa/token-forge">TokenForge</a></h3>
       <div align="center">Enterprise Identity Provider (IdP).</div>
       <br />
       <div align="center">
