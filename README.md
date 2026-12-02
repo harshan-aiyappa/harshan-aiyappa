@@ -4,7 +4,7 @@
 
 <div align="center">
 
-  [![Portfolio](https://img.shields.io/badge/Portfolio-harshan--aiyappa.vercel.app-0a0a0a?style=for-the-badge&logo=framer&logoColor=white)](https://harshan-aiyappa.vercel.app/)
+  [![Portfolio](https://img.shields.io/badge/Portfolio-harshan--aiyappa.vercel.app-0a0a0a?style=for-the-badge&logo=framer&logoColor=white)](https://harshan-aiyappa.vercel.app/?utm_source=github&utm_medium=profile)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2e2e2e?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshan-aiyappa)
   [![Twitter](https://img.shields.io/badge/Twitter-Follow-2e2e2e?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/harshan_aiyappa)
 
