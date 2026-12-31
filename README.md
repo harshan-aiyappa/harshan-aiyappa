@@ -6,13 +6,13 @@
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-harshan--aiyappa.vercel.app-0a0a0a?style=for-the-badge&logo=framer&logoColor=white)](https://harshan-aiyappa.vercel.app/?utm_source=github&utm_medium=profile)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2e2e2e?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshan-aiyappa)
-  [![Twitter](https://img.shields.io/badge/Twitter-Follow-2e2e2e?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/harshan_aiyappa)
+  [![Twitter](https://img.shields.io/badge/Twitter-Follow-2e2e2e?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/HarshanAiyappa)
 
 </div>
 
 <br />
 
-**Full-Stack AI Engineer** with 5+ years shipping production systems end to end: LLM and voice
+**Full-Stack AI Engineer** with nearly 6 years shipping production systems end to end: LLM and voice
 pipelines, RAG and agents, and the APIs, infrastructure and interfaces around them.
 
 **Open to Senior AI roles:** Senior Full-Stack AI Engineer, Senior AI Engineer, AI Systems Engineer.
