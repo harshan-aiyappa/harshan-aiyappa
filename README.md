@@ -6,7 +6,7 @@
 
   [![Portfolio](https://img.shields.io/badge/Portfolio-harshan--aiyappa.vercel.app-0a0a0a?style=for-the-badge&logo=framer&logoColor=white)](https://harshan-aiyappa.vercel.app/?utm_source=github&utm_medium=profile)
   [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-2e2e2e?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/harshan-aiyappa)
-  [![Twitter](https://img.shields.io/badge/Twitter-Follow-2e2e2e?style=for-the-badge&logo=twitter&logoColor=white)](https://x.com/HarshanAiyappa)
+  [![X](https://img.shields.io/badge/X-Follow-2e2e2e?style=for-the-badge&logo=x&logoColor=white)](https://x.com/HarshanAiyappa)
 
 </div>
 
@@ -16,6 +16,19 @@
 pipelines, RAG and agents, and the APIs, infrastructure and interfaces around them.
 
 **Open to Senior AI roles:** Senior Full-Stack AI Engineer, Senior AI Engineer, AI Systems Engineer.
+
+## Latest: FailoverLM
+
+**[FailoverLM](https://github.com/harshan-aiyappa/failoverlm)** is an open-source LLM gateway. When a model stops in the
+middle of an answer, another one picks up from the same word.
+
+<a href="https://github.com/harshan-aiyappa/failoverlm">
+  <img src="https://raw.githubusercontent.com/harshan-aiyappa/failoverlm/main/docs/images/failover-playground.png" alt="FailoverLM's console: the first model stops mid-sentence, the backup finishes the answer, and a timeline shows when" width="100%" />
+</a>
+
+- **0 of 2,400** requests failed when a model broke mid-answer, tested with a fake provider that breaks on purpose
+- Spending limits per customer, and emails, phone and card numbers it recognises hidden from the provider
+- Try it without an API key: [quick start and guide](https://github.com/harshan-aiyappa/failoverlm/blob/main/docs/guide.md)
 
 ## What I work on
 
@@ -35,7 +48,7 @@ pipelines, RAG and agents, and the APIs, infrastructure and interfaces around th
 | **Data & infra** | ![PostgreSQL](https://img.shields.io/badge/-Postgres-2e2e2e?style=flat-square&logo=postgresql&logoColor=white) ![MongoDB](https://img.shields.io/badge/-MongoDB-2e2e2e?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/-Redis-2e2e2e?style=flat-square&logo=redis&logoColor=white) ![Kafka](https://img.shields.io/badge/-Kafka-2e2e2e?style=flat-square&logo=apachekafka&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2e2e2e?style=flat-square&logo=docker&logoColor=white) |
 | **AI** | ![LangGraph](https://img.shields.io/badge/-LangGraph-2e2e2e?style=flat-square) ![LangChain](https://img.shields.io/badge/-LangChain-2e2e2e?style=flat-square) ![OpenAI](https://img.shields.io/badge/-OpenAI-2e2e2e?style=flat-square&logo=openai&logoColor=white) ![Ollama](https://img.shields.io/badge/-Ollama-2e2e2e?style=flat-square) ![LiveKit](https://img.shields.io/badge/-LiveKit-2e2e2e?style=flat-square) ![Whisper](https://img.shields.io/badge/-Whisper-2e2e2e?style=flat-square) |
 
-## Featured work
+## More projects
 
 <table>
   <tr>
@@ -80,19 +93,16 @@ pipelines, RAG and agents, and the APIs, infrastructure and interfaces around th
   </tr>
 </table>
 
-**More:** [DocMind AI](https://github.com/harshan-aiyappa/docmind-ai) (PDF question answering over ChromaDB, OpenAI or local Ollama) ·
+**Also:** [DocMind AI](https://github.com/harshan-aiyappa/docmind-ai) (PDF question answering over ChromaDB, OpenAI or local Ollama) ·
 [InferenceHub](https://github.com/harshan-aiyappa/inference-hub) (Node.js service calling a Python model service over gRPC) ·
 [SpecLens](https://github.com/harshan-aiyappa/spec-lens) (OpenAPI linting for security and style) ·
 [EventReplay](https://github.com/harshan-aiyappa/event-replay) (event-sourced state with replay and snapshots)
 
-## Building next
+## Now
 
-Planned, and built in public. Each ships with a dated evaluation report and the numbers behind it.
-
-- **FailoverLM**: an LLM gateway that fails over between providers mid-stream, with per-customer budgets
-- **PermitRAG**: retrieval that respects document permissions, proven by an adversarial test set
-- **VerifiedSQL**: plain-English analytics where every number in the answer is checked against its query
-- **IncidentLM**: an incident-response agent that proposes fixes; a human approves every action
+- Improving FailoverLM from real feedback. Questions, bug reports and
+  [first contributions](https://github.com/harshan-aiyappa/failoverlm/labels/good%20first%20issue) are welcome.
+- Looking for the next real problem worth solving in the open.
 
 <br />
 
